@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Campus Spots | Reserve</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;family=Merriweather:wght@700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="site-header">
+    <div class="header-top">
+    <a href="index.html" class="logo-link">
+        <img src="images/logo.png" alt="Campus Spots logo: coffee cup stacked on books" class="site-logo">
+    </a>
+
+    <div class="brand-heading">
+        <h1 class="site-title">Campus Spots</h1>
+        <p class="page-label">Reserve</p>
+    </div>
+
+    <nav class="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="study-spots.html" class="nav-link">Study Spots</a></li>
+        <li><a href="reserve.html" class="nav-link active" aria-current="page">Reserve</a></li>
+        </ul>
+    </nav>
+    </div>
+</header>
+
+<main class="main-content">
+    <section class="reserve-section" aria-labelledby="reserve-heading">
+    <h2 id="reserve-heading" class="section-heading reserve-title">Reserve a Study Place</h2>
+
+    <form action="#confirmation" method="get" class="reserve-form-card">
+        <div class="form-group">
+        <label for="spot-select" class="form-label">Choose a spot</label>
+        <select id="spot-select" name="spot" class="form-select" required>
+            <option value="">Select...</option>
+            <option value="Davis Library 8th Floor">Davis Library 8th Floor</option>
+            <option value="Wilson Library Reading Room">Wilson Library Reading Room</option>
+            <option value="Undergraduate Library">Undergraduate Library (UL)</option>
+            <option value="Meantime Coffee Co.">Meantime Coffee Co.</option>
+            <option value="Student Union Study Lounge">Student Union Study Lounge</option>
+            <option value="Health Sciences Quiet Rooms">Health Sciences Quiet Rooms</option>
+        </select>
+        </div>
+
+        <div class="form-group">
+        <label for="date-select" class="form-label">Dates Available</label>
+        <select id="date-select" name="date" class="form-select" required>
+            <option value="">Select...</option>
+            <option value="Monday, Dec 1">Monday, Dec 1</option>
+            <option value="Tuesday, Dec 2">Tuesday, Dec 2</option>
+            <option value="Wednesday, Dec 3">Wednesday, Dec 3</option>
+            <option value="Thursday, Dec 4">Thursday, Dec 4</option>
+            <option value="Friday, Dec 5">Friday, Dec 5</option>
+        </select>
+        </div>
+
+        <div class="form-group">
+        <label for="time-select" class="form-label">Times Available</label>
+        <select id="time-select" name="time" class="form-select" required>
+            <option value="">Select...</option>
+            <option value="9:00 AM - 11:00 AM">9:00 AM - 11:00 AM</option>
+            <option value="11:00 AM - 1:00 PM">11:00 AM - 1:00 PM</option>
+            <option value="1:00 PM - 3:00 PM">1:00 PM - 3:00 PM</option>
+            <option value="3:00 PM - 5:00 PM">3:00 PM - 5:00 PM</option>
+            <option value="5:00 PM - 7:00 PM">5:00 PM - 7:00 PM</option>
+        </select>
+        </div>
+
+        <button type="submit" class="action-btn submit-btn">Confirm Reservation</button>
+
+        <div id="confirmation" class="confirmation-box" role="status">
+        <h3 class="confirmation-heading">Reservation Confirmed!</h3>
+        <p class="confirmation-text">
+            Your campus study spot is booked. Select another location above if you need an additional time slot.
+        </p>
+        </div>
+    </form>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="footer-inner">
+    <img src="images/logo.png" alt="Campus Spots footer logo" class="footer-logo">
+    <div class="footer-info">
+        <p class="footer-brand">Campus Spots</p>
+        <p>Email: <a href="mailto:campus.spots@gmail.com" class="footer-link">campus.spots@gmail.com</a></p>
+        <p>Phone: 980-123-4567</p>
+    </div>
+    </div>
+</footer>
+</body>
+</html>
